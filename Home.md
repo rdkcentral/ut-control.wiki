@@ -76,4 +76,3 @@ UT_LOG_STEP("Executing step 1");
 // ... test logic
 UT_LOG_ERROR("Test failed!");
 ```
-Let me know if you have any other questions.

@@ -31,6 +31,8 @@ UT_ControlPlane_Stop(controlPlane);
 UT_ControlPlane_Exit(controlPlane); 
 ```
 
+For more detailed information on `ut-control_plane` see [ut_control_plane: Overview (ut_control_plane.h)](https://github.com/rdkcentral/ut-control/wiki/ut_control_plane:-Overview-(ut_control_plane.h))
+
 ## 2. ut_kvp.h: Key-Value Pair (KVP) Parsing
 
 ### Purpose
@@ -64,7 +66,7 @@ Key Features:
 - **Remote File Inclusion:** Fetch YAML files from URLs using the !include <https://...> directive.
 - **Unlimited Nesting:** Include as many files as needed, and those files can include other files, forming a hierarchical structure.
 
-For more detailed on kvp module see [ut_kvp: Support for Includes in YAML files](https://github.com/rdkcentral/ut-control/wiki/ut_kvp:-Support-for-Includes-in-YAML-files)
+For more detailed on `ut_kvp.h` [ut_kvp: Support for Includes in YAML files](https://github.com/rdkcentral/ut-control/wiki/ut_kvp:-Support-for-Includes-in-YAML-files)
 
 ## 3. ut_log.h: Logging Utilities
 
@@ -87,3 +89,5 @@ UT_LOG_STEP("Executing step 1");
 // ... test logic
 UT_LOG_ERROR("Test failed!");
 ```
+
+For more detailed information on `ut_log.h` see [ut-log: Overview: UT-Log](https://github.com/rdkcentral/ut-control/wiki/ut%E2%80%90log:-Overview:-UT-Log-(ut_log.h))

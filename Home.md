@@ -16,9 +16,9 @@ This module establishes a control plane that facilitates communication between d
 
 ### Key Features
 
-* **Initialization (`UT_ControlPlane_Init`):** Creates a control plane instance associated with a designated port for monitoring incoming messages.
+* **Initialisation (`UT_ControlPlane_Init`):** Creates a control plane instance associated with a designated port for monitoring incoming messages.
 * **Callback Registration (`UT_ControlPlane_RegisterCallbackOnMessage`):**  Associates message keys (strings) with user-defined callback functions. These callbacks are invoked when a message with the corresponding key is received.
-* **Lifecycle Management (`UT_ControlPlane_Start`, `UT_ControlPlane_Stop`, `UT_ControlPlane_Exit`):** Controls the control plane's operation, allowing you to start/stop message monitoring and release resources when finished.
+* **Life-cycle Management (`UT_ControlPlane_Start`, `UT_ControlPlane_Stop`, `UT_ControlPlane_Exit`):** Controls the control plane's operation, allowing you to start/stop message monitoring and release resources when finished.
 
 ### Usage Example
 
@@ -56,7 +56,7 @@ ut_kvp_destroyInstance(kvp);
 
 ### ut_kvp: Support for Includes in YAML Files
 
-The ut_kvp module has been enhanced internally to support including external YAML files, providing a way to modularize and reuse configuration data.
+The `ut_kvp` module has been enhanced internally to support including external YAML files, providing a way to modularize and reuse configuration data.
 
 Key Features:
 

@@ -1,3 +1,5 @@
+# Key Value Pair
+
 The `ut_kvp` module is a versatile component within the RDK Central project. It offers a structured way to represent and manage data using a simple key-value pair (KVP) paradigm. This framework is particularly valuable in scenarios where you need to:
 
 * **Store Configuration Data:**  Easily define and access configuration settings for your application or system.
@@ -84,3 +86,15 @@ ut_kvp_destroyInstance( pKVPInstance );
 * **Human-Readable Input:** YAML/JSON formats are easy to read and modify.
 * **Configuration Management:** Ideal for storing and managing application configurations.
 * **Data Exchange:** Can be used to pass structured data between components.
+
+## ut_kvp: Support for Includes in YAML Files
+
+The `ut_kvp` module has been enhanced internally to support including external YAML files, providing a way to modularize and reuse configuration data.
+
+**Key Features:**
+
+* **Local File Inclusion:** Reference YAML files within your project's directory structure using the `!include <file:xxx>` directive.
+* **Remote File Inclusion:** Fetch YAML files from URLs using the `!include <https://...>` directive.
+* **Unlimited Nesting:** Include as many files as needed, and those files can include other files, forming a hierarchical structure.
+
+For more detailed information see [ut_kvp: Support for Includes in YAML files](https://github.com/rdkcentral/ut-control/wiki/ut_kvp:-Support-for-Includes-in-YAML-files)

@@ -8,13 +8,13 @@ The feature offers flexible configuration by allowing you to seamlessly include 
 
 * **Local File Inclusion:**
    ```yaml
-   !include <file:database_settings.yml>
+   include <database_settings.yml>
    ```
    This line would embed the contents of a file named `database_settings.yml`, located in the same directory as the main YAML file.
 
 * **Remote File Inclusion:**
    ```yaml
-   !include <https://raw.githubusercontent.com/example/repo/main/common_settings.yml>
+   include <https://raw.githubusercontent.com/example/repo/main/common_settings.yml>
    ```
    This line would download and incorporate the contents of the `common_settings.yml` file hosted on GitHub.
 
@@ -28,13 +28,13 @@ You can include as many files as needed, and these files can themselves include 
 hdmicec:
   extendedfeatures: false
 
-!include <file:hdmi_settings.yml>
-!include <https://example.com/audio_settings.yml> 
+include <hdmi_settings.yml>
+include <https://example.com/audio_settings.yml> 
 ```
 
 * This file contains your primary configuration.
-* Use `!include <file:relative_path.yml>` for local files.
-* Use `!include <https://URL>` for remote files.
+* Use `include <relative_path.yml>` for local files.
+* Use `include <https://URL>` for remote files.
 
 2. **Included YAML Files**
 

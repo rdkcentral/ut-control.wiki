@@ -31,7 +31,6 @@ UT_ControlPlane_Stop(controlPlane);
 UT_ControlPlane_Exit(controlPlane); 
 ```
 
-
 ## 2. ut_kvp.h: Key-Value Pair (KVP) Parsing
 
 ### Purpose
@@ -54,6 +53,12 @@ char buffer[256];
 ut_kvp_getStringField(kvp, "name", buffer, sizeof(buffer));
 ut_kvp_destroyInstance(kvp);
 ```
+
+### Extended Features
+
+The following features are internal to the module and should be reviewed.
+ 
+- [ut_kvp: Support for Includes in YAML files](https://github.com/rdkcentral/ut-control/wiki/ut_kvp:-Support-for-Includes-in-YAML-files)
 
 ## 3. ut_log.h: Logging Utilities
 

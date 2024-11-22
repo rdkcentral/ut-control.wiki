@@ -8,13 +8,13 @@ The feature offers flexible configuration by allowing you to seamlessly include 
 
 * **Local File Inclusion:**
    ```yaml
-   include <database_settings.yml>
+   include: database_settings.yml
    ```
    This line would embed the contents of a file named `database_settings.yml`, located in the same directory as the main YAML file.
 
 * **Remote File Inclusion:**
    ```yaml
-   include <https://raw.githubusercontent.com/example/repo/main/common_settings.yml>
+   include: https://raw.githubusercontent.com/example/repo/main/common_settings.yml
    ```
    This line would download and incorporate the contents of the `common_settings.yml` file hosted on GitHub.
 
@@ -28,8 +28,8 @@ You can include as many files as needed, and these files can themselves include 
 hdmicec:
   extendedfeatures: false
 
-include <hdmi_settings.yml>
-include <https://example.com/audio_settings.yml> 
+include: hdmi_settings.yml
+include: https://example.com/audio_settings.yml
 ```
 
 * This file contains your primary configuration.
@@ -64,5 +64,6 @@ myFeaturesEnabled = ut_kvp_getUInt32Field( gpMainTestInstance, "myFeatures.enabl
 ```
 
 For more detailed information on the kvp module see [ut_kvp: A Flexible Key-Value Pair Framework](https://github.com/rdkcentral/ut-control/wiki/ut_kvp:-A-Flexible-Key%E2%80%90Value-Pair-Framework)
+More Examples: https://github.com/rdkcentral/ut-control/tree/develop/tests/src/assets/include
 
 

@@ -41,18 +41,19 @@ This module simplifies the parsing and handling of configuration data stored in 
 
 ### Key Features
 
-* **KVP Instance Management (`ut_kvp_createInstance`, `ut_kvp_destroyInstance`):** Creates and destroys instances for holding KVP data.
-* **Data Loading (`ut_kvp_open`, `ut_kvp_openMemory`):** Parses KVP data from files or memory buffers into KVP instances.
-* **Value Retrieval (`ut_kvp_getBoolField`, `ut_kvp_getStringField`, etc.):** Retrieves values of different data types (boolean, string, integer, float) based on their keys.
+*   **KVP Instance Management (`ut_kvp_createInstance`, `ut_kvp_destroyInstance`)**: Creates and destroys instances for holding KVP data.
+*   **Data Loading (`ut_kvp_open`, `ut_kvp_openMemory`)**: Parses KVP data from files or memory buffers into KVP instances.  **Multiple files can be opened and concatenated together into a single KVP instance using these functions. This allows all variables from all files to be accessible within the instance.**
+*   **Value Retrieval (`ut_kvp_getBoolField`, `ut_kvp_getStringField`, etc.)**: Retrieves values of different data types (boolean, string, integer, float) based on their keys.
 
 ### Usage Example
 
-```c
+```c++
 ut_kvp_instance_t *kvp = ut_kvp_createInstance();
-ut_kvp_open(kvp, "config.txt"); // Load KVP data from file
-bool enabled = ut_kvp_getBoolField(kvp, "featureEnabled"); 
+ut_kvp_open(kvp, "config1.txt"); // Load KVP data from the first file
+ut_kvp_open(kvp, "config2.txt"); // Load KVP data from the second file - concatenated with the first
+bool enabled = ut_kvp_getBoolField(kvp, "featureEnabled"); // Access variables from both files
 char buffer[256];
-ut_kvp_getStringField(kvp, "name", buffer, sizeof(buffer));
+ut_kvp_getStringField(kvp, "name", buffer, sizeof(buffer)); 
 ut_kvp_destroyInstance(kvp);
 ```
 
@@ -60,13 +61,13 @@ ut_kvp_destroyInstance(kvp);
 
 The `ut_kvp` module has been enhanced internally to support including external YAML files, providing a way to modularize and reuse configuration data.
 
-Key Features:
+**Key Features:**
 
-- **Local File Inclusion:** Reference YAML files within your project's directory structure using the !include <file:xxx> directive.
-- **Remote File Inclusion:** Fetch YAML files from URLs using the !include <https://...> directive.
-- **Unlimited Nesting:** Include as many files as needed, and those files can include other files, forming a hierarchical structure.
+*   **Local File Inclusion**: Reference YAML files within your project's directory structure using the `!include file:xxx` directive.
+*   **Remote File Inclusion**: Fetch YAML files from URLs using the `!include https://...` directive.
+*   **Unlimited Nesting**: Include as many files as needed, and those files can include other files, forming a hierarchical structure.
 
-For more detailed on `ut_kvp.h` [ut_kvp: Support for Includes in YAML files](https://github.com/rdkcentral/ut-control/wiki/ut_kvp:-Support-for-Includes-in-YAML-files)
+For more detailed information on `ut_kvp.h`, refer to the documentation on [ut_kvp: Support for Includes in YAML files.](https://github.com/rdkcentral/ut-control/wiki/ut_kvp:-Support-for-Includes-in-YAML-files)
 
 ## 3. ut_log.h: Logging Utilities
 

@@ -18,7 +18,7 @@ The feature offers flexible configuration by allowing you to seamlessly include 
    ```
    This line would download and incorporate the contents of the `common_settings.yml` file hosted on GitHub.
 
-You can include as many files as needed, and these files can themselves include other files, forming a nested structure to organize your configuration effectively.  For instance, your main configuration could include a file for network settings, which then includes a file for specific WiFi configurations.
+You can include as many files as needed(currently configured to 10), and these files can themselves include other files, forming a nested structure to organize your configuration effectively.  For instance, your main configuration could include a file for network settings, which then includes a file for specific WiFi configurations.
 
 ## Example
 
